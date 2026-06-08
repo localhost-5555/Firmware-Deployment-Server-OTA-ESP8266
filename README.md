@@ -2,7 +2,7 @@
 
 This project includes a Flask server with an interface for upload a binary file which will be available in a route to be download. The other part is the code for an Esp8266 to check the version available on the server and if it's different from the current version running on the Esp8266, it will download the binary and update the firmware.
 
-![App Screenshot](./docs/screenshots/interface.png)
+![App Screenshot](./docs/img/interface1.png)
 
 
 ## Tech Stack
@@ -56,14 +56,14 @@ The code for Esp8266 is mainly for getting the binary from the server to perform
 
 Upload a new binary selecting a different version from **binaries** directory.
 
-![App Screenshot](./docs/screenshots/upload.png) 
+![App Screenshot](./docs/img/upload.png) 
 
 The version in this repository is 1.0.1.
 
-![App Screenshot](./docs/screenshots/code1.png)
+![App Screenshot](./docs/img/code1.png)
 
 There's three example binaries, the only difference is the delay for turning on/off the led, delay for **version 1.0.1** is 1 second, **version 1.0.3** is 3 seconds, and **version 1.0.5** is 5 seconds. You can find binaries in the **binaries** directory, if you want to try them out.
 
-![App Screenshot](./docs/screenshots/code2.png)
+![App Screenshot](./docs/img/code2.png)
 
 Once the file loads successfully, it's ready to deploy, click on "Deploy New Firmware", this will change the firmware on the **firmware** directory and change the version on **config.json** file. The name of the binary file will be used as the name of the version.
